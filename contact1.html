@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Amit Sharma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .page-wrapper { padding-top: var(--header-height); }
+    .contact-page-hero { padding: 80px 0 20px; text-align: center; }
+    .contact-page-hero h1 { font-size: var(--h2-size); }
+  </style>
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="index.html" class="logo-text" style="text-decoration:none;">Amit Sharma</a>
+      </div>
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="index.html#skills" class="nav-link">Skills</a></li>
+        <li class="nav-item"><a href="index.html#projects" class="nav-link">Projects</a></li>
+        <li class="nav-item"><a href="index.html#services" class="nav-link">Services</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="nav-toggle">
+        <div class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></div>
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-wrapper">
+    <section class="contact-page-hero">
+      <div class="container">
+        <h1>Contact Me</h1>
+        <p class="section-subtitle">Send me a message. I’ll reply by email.</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container">
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-details"><h4>Email</h4><p>amitshofficial@gmail.com</p></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-details"><h4>Phone</h4><p>+91 9415112116 , 9794256955</p></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="contact-details"><h4>Location</h4><p>Uttar Pradesh, India</p></div>
+            </div>
+            <div class="whatsapp-cta">
+              <a href="https://wa.me/919415112116" target="_blank" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i><span>Chat on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" id="name" name="name" required placeholder=" " />
+              <label for="name">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" required placeholder=" " />
+              <label for="email">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="phone" name="phone" placeholder=" " />
+              <label for="phone">Phone</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" required placeholder=" " />
+              <label for="subject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="6" required placeholder=" "></textarea>
+              <label for="message">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <p id="form-status" style="margin-top:12px;color:var(--text-light);"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-text"><p>&copy; 2025 Amit Sharma. All rights reserved.</p></div>
+        <div class="footer-social">
+          <a href="https://github.com/amitshofficial" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/amitshofficial" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="https://twitter.com/amitshofficial" target="_blank" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="https://instagram.com/amitshofficial" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- AI Chat Widget -->
+  <div id="ai-chat" class="ai-chat">
+    <button id="ai-chat-toggle" class="ai-chat-toggle" aria-label="Open chat">
+      <i class="fas fa-comments"></i>
+    </button>
+    <div class="ai-chat-window" id="ai-chat-window" aria-live="polite">
+      <div class="ai-chat-header">
+        <span>Ask Amit's AI</span>
+        <button id="ai-chat-close" class="ai-chat-close" aria-label="Close chat">&times;</button>
+      </div>
+      <div class="ai-chat-messages" id="ai-chat-messages">
+        <div class="ai-msg ai-msg-bot">Hi! I’m Amit’s AI assistant. How can I help you?</div>
+      </div>
+      <form id="ai-chat-form" class="ai-chat-input" autocomplete="off">
+        <input id="ai-chat-text" type="text" placeholder="Type your message..." required />
+        <button type="submit" class="btn btn-primary">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Google reCAPTCHA v3 -->
+  <script src="https://www.google.com/recaptcha/api.js?render=6LcRXuUrAAAAAOdCfZMATloEm2ZCvxXYZ_WxnCEb"></script>
+  <script src="script.js"></script>
+  <script>
+    // Override: wire contact form to backend API
+    (function(){
+      const form = document.getElementById('contact-form');
+      const status = document.getElementById('form-status');
+      if (!form) return;
+
+      form.addEventListener('submit', async function(e){
+        e.preventDefault();
+        status.textContent = '';
+
+        const data = {
+          name: form.name.value.trim(),
+          email: form.email.value.trim(),
+          phone: form.phone.value.trim(),
+          subject: form.subject.value.trim(),
+          message: form.message.value.trim()
+        };
+
+        // Front-end validation
+        if (!data.name || !data.email || !data.subject || !data.message) {
+          status.style.color = '#e74c3c';
+          status.textContent = 'Please fill in all required fields.';
+          return;
+        }
+
+        const btn = form.querySelector('.btn-submit');
+        const original = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<span>Sending...</span><i class="fas fa-spinner fa-spin"></i>';
+
+        try {
+          const res = await fetch('http://localhost:5000/api/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data)
+          });
+          const json = await res.json();
+          if (!res.ok) throw new Error(json.error || 'Failed to send');
+
+          status.style.color = '#27ae60';
+          status.textContent = 'Message sent successfully! I\'ll get back to you soon.';
+          form.reset();
+        } catch (err) {
+          status.style.color = '#e74c3c';
+          status.textContent = 'Error: ' + err.message + '. Please try again later.';
+        } finally {
+          btn.disabled = false;
+          btn.innerHTML = original;
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
